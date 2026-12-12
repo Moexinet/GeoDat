@@ -1,0 +1,7 @@
+built_at=2026-12-12 16:09:38 (UTC+8)
+go_version=go version go1.27.5 linux/amd64
+runner_arch=x86_64
+yq: status=unchanged upstream_commit=e1e216a sha256=d04da8d44f59a898dc9a92dfe7055ca4e2e50bd1fd3bdaa506a5f07cfd3bfd91
+geoip: status=updated upstream_commit=e1c7dda sha256=823338d829ca73fb121696e7ec4d6abf5303ec5e3527ba83b0cde93daacb19d5
+geosite: status=updated upstream_commit=22575fe sha256=263433417e410fe38f9ab2b3bdbb32543630eb49b8befcd642ffa03606a9b8e5
+converter: status=unchanged upstream_commit=7dea278 sha256=96078226047bf26f3590cfb4b0dcf8e30206f375f89aab914988606f3069138c
